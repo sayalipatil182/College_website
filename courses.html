@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Courses</title>
+
+<style>
+
+/* background */
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+}
+
+/* header */
+header{
+background: rgba(0,0,0,0.6);
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+/* logo */
+.logo{
+width:55px;
+height:55px;
+transition:0.5s;
+}
+
+.logo:hover{
+transform:scale(1.2);
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* navbar */
+nav{
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:8px 15px;
+border-radius:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#4facfe;
+color:white;
+transform:scale(1.1);
+}
+
+/* course container */
+.course-box{
+width:90%;
+margin:auto;
+margin-top:40px;
+}
+
+/* heading */
+h1{
+text-align:center;
+margin-bottom:30px;
+letter-spacing:1px;
+}
+
+/* course cards */
+.course{
+background: rgba(0,0,0,0.45);
+padding:20px;
+margin-bottom:20px;
+border-radius:15px;
+box-shadow:0 5px 12px rgba(0,0,0,0.4);
+transition:0.3s;
+animation: fadeIn 1s;
+}
+
+.course:hover{
+transform:translateY(-5px) scale(1.02);
+background: rgba(0,0,0,0.6);
+}
+
+/* course title */
+h2{
+color:#00f2fe;
+}
+
+/* text */
+p{
+line-height:1.6;
+}
+
+/* animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* icon style */
+.icon{
+font-size:20px;
+margin-right:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<img src="C:\Users\moraya\Desktop\wpd project\WhatsApp Image 2026-03-08 at 3.55.07 PM.jpeg" class="logo">
+<h1>GRWPT Courses</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="courses.html">Courses</a>
+<a href="admission.html">Admission</a>
+<a href="facilities.html">Facilities</a>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="course-box">
+
+<h1>Our Courses</h1>
+
+<div class="course">
+<h2><span class="icon">💻</span>Computer Engineering</h2>
+<p>
+Learn programming languages, software development, networking and database concepts.
+</p>
+</div>
+
+<div class="course">
+<h2><span class="icon">🌐</span>Information Technology (IT)</h2>
+<p>
+Study web development, coding, database, cybersecurity and modern IT skills.
+</p>
+</div>
+
+<div class="course">
+<h2><span class="icon">🏗</span>Civil Engineering</h2>
+<p>
+Learn construction technology, building design, roads, bridges and infrastructure.
+</p>
+</div>
+
+<div class="course">
+<h2><span class="icon">👗</span>DDGM (Dress Designing & Garment Manufacturing)</h2>
+<p>
+Study fashion designing, garment production, textile knowledge and creativity skills.
+</p>
+</div>
+
+<div class="course">
+<h2><span class="icon">⚡</span>Electrical Engineering</h2>
+<p>
+Learn electrical circuits, power systems, machines and wiring concepts.
+</p>
+</div>
+
+<div class="course">
+<h2><span class="icon">📡</span>Electronics Engineering</h2>
+<p>
+Study electronic devices, circuits, communication systems and microcontrollers.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>

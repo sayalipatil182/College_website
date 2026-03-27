@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Facilities</title>
+
+<style>
+
+/* background */
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+}
+
+/* header */
+header{
+background: rgba(0,0,0,0.6);
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+/* logo */
+.logo{
+width:55px;
+height:55px;
+transition:0.5s;
+}
+
+.logo:hover{
+transform:scale(1.2);
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* navbar */
+nav{
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:8px 15px;
+border-radius:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#4facfe;
+color:white;
+transform:scale(1.1);
+}
+
+/* heading */
+h1{
+text-align:center;
+margin-top:30px;
+letter-spacing:1px;
+}
+
+/* grid layout */
+.grid{
+width:90%;
+margin:auto;
+margin-top:30px;
+
+display:grid;
+grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* attractive card */
+.card{
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+border-radius:18px;
+padding:15px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+transition:0.4s;
+position:relative;
+overflow:hidden;
+}
+
+/* shine animation */
+.card::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,0.4),transparent);
+transition:0.5s;
+}
+
+.card:hover::before{
+left:100%;
+}
+
+/* hover effect */
+.card:hover{
+transform: translateY(-8px) scale(1.03);
+box-shadow:0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* same image size */
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:10px;
+transition:0.4s;
+}
+
+/* zoom image */
+.card:hover img{
+transform:scale(1.08);
+}
+
+/* title */
+.card h3{
+margin:8px 0;
+}
+
+/* button */
+.card a{
+display:inline-block;
+margin-top:8px;
+padding:6px 14px;
+border-radius:20px;
+background:#00f2fe;
+color:black;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.card a:hover{
+background:white;
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<img src="C:\Users\moraya\Desktop\wpd project\WhatsApp Image 2026-03-08 at 3.55.07 PM.jpeg" class="logo">
+<h1>GRWPT Facilities</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="courses.html">Courses</a>
+<a href="admission.html">Admission</a>
+<a href="facilities.html">Facilities</a>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<h1>Our Facilities</h1>
+
+<div class="grid">
+
+<div class="card">
+<img src="C:\Users\moraya\Desktop\wpd project\library.jpeg">
+<h3>📚 Library</h3>
+<a href="library.html">View</a>
+</div>
+
+<div class="card">
+<img src="C:\Users\moraya\Desktop\wpd project\lab2.jpeg">
+<h3>💻 Computer Lab</h3>
+<a href="lab.html">View</a>
+</div>
+
+
+
+<div class="card">
+<img src="C:\Users\moraya\Desktop\wpd project\WhatsApp Image 2026-03-26 at 11.44.16 PM.jpeg">
+<h3>🍴 Canteen</h3>
+<a href="canteen.html">View</a>
+</div>
+
+<div class="card">
+<img src="C:\Users\moraya\Desktop\wpd project\akshara.jpeg">
+<h3>🏠 Hostel</h3>
+<a href="hostel.html">View</a>
+</div>
+
+</div>
+
+</body>
+</html>

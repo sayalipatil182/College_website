@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact - GRWPT</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+}
+
+/* header */
+header{
+background: rgba(0,0,0,0.6);
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+.logo{
+width:55px;
+height:55px;
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* navbar */
+nav{
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+margin:8px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:8px 15px;
+border-radius:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#4facfe;
+color:white;
+}
+
+/* container */
+.container{
+width:90%;
+margin:auto;
+margin-top:40px;
+background: rgba(0,0,0,0.45);
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 12px rgba(0,0,0,0.4);
+animation: fadeIn 1s;
+}
+
+h1{
+text-align:center;
+}
+
+h2{
+color:#00f2fe;
+border-bottom:2px solid #00f2fe;
+padding-bottom:5px;
+margin-top:25px;
+}
+
+p{
+line-height:1.6;
+}
+
+/* form */
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:8px;
+margin-bottom:15px;
+border-radius:6px;
+border:none;
+}
+
+button{
+background:#00f2fe;
+color:black;
+padding:10px;
+border:none;
+width:100%;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#4facfe;
+color:white;
+}
+
+/* map */
+.map{
+margin-top:20px;
+border-radius:12px;
+overflow:hidden;
+}
+
+/* animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<img src="C:\Users\moraya\Desktop\wpd project\WhatsApp Image 2026-03-08 at 3.55.07 PM.jpeg" class="logo">
+<h1>GRWPT Contact</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="courses.html">Courses</a>
+<a href="admission.html">Admission</a>
+<a href="facilities.html">Facilities</a>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<h1>Contact Us</h1>
+
+<h2>College Address</h2>
+
+<p>
+Government Residential Women Polytechnic (GRWPT)<br>
+Tasgaon Road, Sangli<br>
+Maharashtra, India
+</p>
+
+<h2>Contact Details</h2>
+
+<p>
+Phone: 0233-1234567<br>
+Email: grwpt@email.com
+</p>
+
+<h2>College Location Map</h2>
+
+<div class="map">
+
+<iframe
+src="https://www.google.com/maps?q=Government+Residential+Women+Polytechnic+Sangli&output=embed"
+width="50%"
+height="300"
+style="border:0;">
+</iframe>
+
+</div>
+
+<h2>Send Message</h2>
+
+<form>
+
+<label>Your Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+
+<label>Message</label>
+<textarea rows="4" placeholder="Write your message"></textarea>
+
+<button>Send</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

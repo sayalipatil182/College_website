@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Gymkhana - GRWPT</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+}
+
+/* header */
+header{
+background:rgba(0,0,0,0.6);
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+.logo{
+width:55px;
+height:55px;
+animation:spin 6s linear infinite;
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* navbar */
+nav{
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+margin:6px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:8px 14px;
+border-radius:20px;
+transition:0.3s;
+display:inline-block;
+}
+
+nav a:hover{
+background:#4facfe;
+color:white;
+}
+
+/* container */
+.container{
+width:90%;
+margin:auto;
+margin-top:40px;
+background:rgba(0,0,0,0.45);
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 12px rgba(0,0,0,0.4);
+animation:fadeIn 1s;
+}
+
+/* title */
+h1{
+text-align:center;
+}
+
+/* cards */
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+color:black;
+padding:15px;
+border-radius:12px;
+text-align:center;
+transition:0.3s;
+}
+
+.card img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+/* animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png" class="logo">
+
+<h1>GRWPT</h1>
+
+</header>
+
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="courses.html">Courses</a>
+
+<a href="admission.html">Admission</a>
+
+<a href="facilities.html">Facilities</a>
+
+<a href="library.html">Library</a>
+
+<a href="lab.html">Computer Lab</a>
+
+<a href="gymkhana.html">Gymkhana</a>
+
+<a href="canteen.html">Canteen</a>
+
+<a href="hostel.html">Hostel</a>
+
+<a href="faculty.html">Faculty</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+
+<div class="container">
+
+<h1>Gymkhana</h1>
+
+<p>
+Gymkhana provides sports and physical activities facilities for students.
+It helps to improve fitness, teamwork and leadership skills.
+College organizes indoor and outdoor sports competitions every year.
+</p>
+
+
+<div class="cards">
+
+<div class="card">
+
+<img src="cricket.jpg">
+
+<h3>Cricket</h3>
+
+<p>Outdoor cricket ground available for students.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="badminton.jpg">
+
+<h3>Badminton</h3>
+
+<p>Indoor badminton court facility available.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="tabletennis.jpg">
+
+<h3>Table Tennis</h3>
+
+<p>Table tennis equipment available.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="volleyball.jpg">
+
+<h3>Volleyball</h3>
+
+<p>Volleyball ground for practice and matches.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="chess.jpg">
+
+<h3>Chess</h3>
+
+<p>Indoor chess facility for students.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="carrom.jpg">
+
+<h3>Carrom</h3>
+
+<p>Carrom boards available in gymkhana hall.</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</body>
+</html>

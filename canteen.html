@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Canteen</title>
+
+<style>
+
+/* background */
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+}
+
+/* header */
+header{
+background: rgba(0,0,0,0.6);
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+/* logo animation */
+.logo{
+width:55px;
+height:55px;
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* navbar */
+nav{
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:8px 15px;
+border-radius:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#4facfe;
+color:white;
+transform:scale(1.1);
+}
+
+/* container */
+.container{
+width:90%;
+margin:auto;
+margin-top:40px;
+background: rgba(0,0,0,0.45);
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 12px rgba(0,0,0,0.4);
+animation: fadeIn 1s;
+}
+
+/* headings */
+h1{
+text-align:center;
+}
+
+h2{
+color:#00f2fe;
+border-bottom:2px solid #00f2fe;
+padding-bottom:5px;
+margin-top:25px;
+}
+
+/* table */
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+background:white;
+color:black;
+border-radius:10px;
+overflow:hidden;
+}
+
+th{
+background:#00f2fe;
+padding:12px;
+}
+
+td{
+padding:10px;
+text-align:center;
+border-bottom:1px solid lightgray;
+}
+
+/* image style */
+.food-img{
+width:80px;
+height:80px;
+object-fit:cover;
+border-radius:8px;
+transition:0.3s;
+}
+
+.food-img:hover{
+transform:scale(1.2);
+}
+
+/* row hover */
+tr:hover{
+background:#e0f7fa;
+}
+
+/* animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<img src="C:\Users\moraya\Desktop\wpd project\WhatsApp Image 2026-03-08 at 3.55.07 PM.jpeg" class="logo">
+<h1>GRWPT Canteen</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="courses.html">Courses</a>
+<a href="admission.html">Admission</a>
+<a href="facilities.html">Facilities</a>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<h1>Canteen</h1>
+
+<p>
+College canteen provides hygienic and fresh food for students at affordable price.
+Students can enjoy snacks, meals and beverages during break time.
+</p>
+
+<h2>Menu</h2>
+
+<table>
+
+<tr>
+<th>Sr No</th>
+<th>Food</th>
+<th>Image</th>
+<th>Price (₹)</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Samosa</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\samosa.jpeg" class="food-img"></td>
+<td>15</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Vada Pav</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\vadapav.jpeg" class="food-img"></td>
+<td>20</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Poha</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\poha.jpeg" class="food-img"></td>
+<td>25</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Veg Manchurian</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\manchurian.jpeg" class="food-img"></td>
+<td>40</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Noodles</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\noodles.jpeg" class="food-img"></td>
+<td>50</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Tea</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\tea.jpeg" class="food-img"></td>
+<td>10</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Coffee</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\coffee.jpeg" class="food-img"></td>
+<td>15</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>Dosa & Idli</td>
+<td><img src="C:\Users\moraya\Desktop\wpd project\dosa.jpeg" class="food-img"></td>
+<td>30</td>
+</tr>
+
+</table>
+
+<h2>Facilities</h2>
+
+<table>
+
+<tr>
+<th>Sr No</th>
+<th>Service</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Clean Seating Area</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>RO Drinking Water</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Fast Service</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Affordable Price</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

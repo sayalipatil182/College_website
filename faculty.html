@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Faculty</title>
+
+<style>
+
+/* background */
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+}
+
+/* header */
+header{
+background: rgba(0,0,0,0.6);
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+/* logo */
+.logo{
+width:55px;
+height:55px;
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* navbar */
+nav{
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:8px 15px;
+border-radius:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#4facfe;
+color:white;
+transform:scale(1.1);
+}
+
+/* container */
+.container{
+width:90%;
+margin:auto;
+margin-top:40px;
+background: rgba(0,0,0,0.45);
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 12px rgba(0,0,0,0.4);
+animation: fadeIn 1s;
+}
+
+h1{
+text-align:center;
+}
+
+h2{
+color:#00f2fe;
+border-bottom:2px solid #00f2fe;
+padding-bottom:5px;
+margin-top:30px;
+}
+
+/* 3 cards in one row */
+.faculty-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+justify-items:center;
+margin-top:20px;
+}
+
+/* card design */
+.faculty-card{
+background:white;
+color:black;
+width:220px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+text-align:center;
+transition:0.3s;
+}
+
+.faculty-card:hover{
+transform:scale(1.07);
+}
+
+/* image same size */
+.faculty-card img{
+width:120px;
+height:120px;
+object-fit:cover;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+/* table */
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+background:white;
+color:black;
+border-radius:10px;
+overflow:hidden;
+}
+
+th{
+background:#00f2fe;
+padding:12px;
+}
+
+td{
+padding:10px;
+text-align:center;
+border-bottom:1px solid lightgray;
+}
+
+tr:hover{
+background:#e0f7fa;
+}
+
+/* animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<img src="C:\Users\moraya\Desktop\wpd project\WhatsApp Image 2026-03-08 at 3.55.07 PM.jpeg" class="logo">
+<h1>GRWPT Faculty</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="courses.html">Courses</a>
+<a href="admission.html">Admission</a>
+<a href="facilities.html">Facilities</a>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<h1>Our Faculty</h1>
+
+<div class="faculty-container">
+
+<div class="faculty-card">
+<img src="C:\Users\moraya\Desktop\wpd project\shobha.jpeg">
+<h3>SMT. SHOBHA A. NADGERI</h3>
+<p>Department: IT</p>
+<p>Qualification: B.E CSE</p>
+</div>
+
+<div class="faculty-card">
+<img src="C:\Users\moraya\Desktop\wpd project\sujata.jpeg">
+<h3>SMT. SUJATA B. PATIL</h3>
+<p>Department: CO</p>
+<p>Qualification: M.Tech CSE</p>
+</div>
+
+<div class="faculty-card">
+<img src="C:\Users\moraya\Desktop\wpd project\minal.jpeg">
+<h3>SMT. MINAL A. YADAV</h3>
+<p>Department: DDGM</p>
+<p>Qualification: M.E</p>
+</div>
+
+<div class="faculty-card">
+<img src="C:\Users\moraya\Desktop\wpd project\pm.jpeg">
+<h3>Miss. P.M.Shinde</h3>
+<p>Department: Electrical</p>
+<p>Qualification: M.E</p>
+</div>
+
+<div class="faculty-card">
+<img src="C:\Users\moraya\Desktop\wpd project\sb.jpeg">
+<h3>Dr.S.B.Patil</h3>
+<p>Department: Electronics & Telecommunication</p>
+<p>Qualification: M.Tech</p>
+</div>
+
+<div class="faculty-card">
+<img src="C:\Users\moraya\Desktop\wpd project\anand.jpeg">
+<h3>Shri. Anand Pendharkar</h3>
+<p>Department: Civil</p>
+<p>Qualification: M.E</p>
+</div>
+
+</div>
+
+<h2>Faculty Council Members</h2>
+
+<table>
+
+<tr>
+<th>Sr No</th>
+<th>Name</th>
+<th>Department</th>
+<th>Designation</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Radhika Krishnat Pisal</td>
+<td>EJTY</td>
+<td>General Secretary</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Pooja Hindurao Suryawanshi</td>
+<td>IFTY</td>
+<td>Deputy General Secretary</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Asmita Hanumant Kanse</td>
+<td>EJSY</td>
+<td>Mess & Canteen Secretary</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Kiran Rajendra Jadhav</td>
+<td>COTY</td>
+<td>Sports Secretary (Outdoor)</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Samruddhi Sachin Jadhav</td>
+<td>CESY</td>
+<td>Sports Secretary (Indoor)</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Iptasam Dilavar Mulani</td>
+<td>IFSY</td>
+<td>Cultural Secretary</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Vaishnavi Vinayak Misal</td>
+<td>CETY</td>
+<td>Gathering Secretary</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>Sayali Mahadev Patil</td>
+<td>DDSY</td>
+<td>Magazine Secretary</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>Shreya Arun Kale</td>
+<td>EESY</td>
+<td>National Secretary (Institute)</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>Vaishnavi Shashikant Gharge</td>
+<td>IFTY</td>
+<td>National Secretary (MSBTE)</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

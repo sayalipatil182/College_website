@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GRWPT Tasgaon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>GRWPT Tasgaon</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="programs.html">Programs</a>
+<a href="facilities.html">Facilities</a>
+<a href="admission.html">Admission</a>
+<a href="placement.html">Placement</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<h2>Welcome to GRWPT</h2>
+
+<img src="images/college.jpg" width="500">
+
+<p>Government Residential Women's Polytechnic Tasgaon.</p>
+
+</div>
+
+<footer>
+<p>© 2026 GRWPT Tasgaon</p>
+</footer>
+
+</body>
+</html>

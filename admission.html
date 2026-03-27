@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admission</title>
+
+<style>
+
+/* background */
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+}
+
+/* header */
+header{
+background: rgba(0,0,0,0.6);
+padding:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+/* logo animation */
+.logo{
+width:55px;
+height:55px;
+transition:0.5s;
+}
+
+.logo:hover{
+transform:scale(1.2);
+}
+
+@keyframes spin{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* navbar */
+nav{
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:8px 15px;
+border-radius:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#4facfe;
+color:white;
+transform:scale(1.1);
+}
+
+/* admission container */
+.admission-box{
+width:85%;
+margin:auto;
+background: rgba(0,0,0,0.45);
+padding:30px;
+margin-top:40px;
+border-radius:15px;
+box-shadow:0 5px 12px rgba(0,0,0,0.4);
+animation: fadeIn 1s;
+}
+
+/* heading */
+h1{
+text-align:center;
+margin-bottom:20px;
+letter-spacing:1px;
+}
+
+h2{
+color:#00f2fe;
+border-bottom:2px solid #00f2fe;
+padding-bottom:5px;
+}
+
+/* text */
+p{
+line-height:1.6;
+}
+
+/* list */
+ul{
+padding-left:20px;
+}
+
+li{
+margin:8px 0;
+padding:8px;
+background:white;
+color:black;
+border-radius:8px;
+transition:0.3s;
+}
+
+li:hover{
+background:#00f2fe;
+color:white;
+transform:translateX(8px);
+}
+
+/* form */
+form{
+margin-top:20px;
+}
+
+label{
+font-weight:bold;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin-top:8px;
+margin-bottom:15px;
+border-radius:8px;
+border:none;
+outline:none;
+}
+
+/* button */
+button{
+background:#00f2fe;
+color:black;
+padding:12px;
+border:none;
+width:100%;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+transform:scale(1.05);
+}
+
+/* animation */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<img src="C:\Users\moraya\Desktop\wpd project\WhatsApp Image 2026-03-08 at 3.55.07 PM.jpeg" class="logo">
+<h1>GRWPT Admission</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="courses.html">Courses</a>
+<a href="admission.html">Admission</a>
+<a href="facilities.html">Facilities</a>
+<a href="faculty.html">Faculty</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="admission-box">
+
+<h1>Admission Form</h1>
+
+<h2>Eligibility</h2>
+<ul>
+<li>Student must pass 10th or 12th</li>
+<li>Valid documents required</li>
+<li>Entrance exam (if required)</li>
+</ul>
+
+<h2>Required Documents</h2>
+<ul>
+<li>Marksheet</li>
+<li>Aadhar Card</li>
+<li>Leaving Certificate</li>
+<li>Passport size photo</li>
+</ul>
+
+<h2>Apply Now</h2>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+
+<label>Mobile Number</label>
+<input type="text" placeholder="Enter mobile number">
+
+<label>Select Course</label>
+<select>
+<option>Computer Engineering</option>
+<option>Information Technology</option>
+<option>Civil Engineering</option>
+<option>DDGM</option>
+<option>Electrical Engineering</option>
+<option>Electronics Engineering</option>
+</select>
+
+<button>Submit Application</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
